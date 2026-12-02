@@ -1,6 +1,6 @@
 # Hi there, I'm Qasim Abbasi 👋
 
-## 🚀 Android/Mobile App Developer | Team Lead
+## 🚀 AI Mobile App Developer | Team Lead
 
 With over 8 years of hands-on experience in native Android development (Kotlin & Java) and close to a year in Flutter (Dart), I specialize in building scalable, secure, and user-centric mobile applications. My journey spans domains like POS systems, service booking platforms, and enterprise field solutions.
 
